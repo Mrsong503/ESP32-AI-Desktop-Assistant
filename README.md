@@ -35,8 +35,9 @@ Eliya's Mind/
 ├── app/                   # PWA 前端（规划中）
 ├── docs/                  # 文档
 │   ├── Architecture.md
-│   └── Hardware.md
-├── PROGRESS.md            # 项目进度记录
+│   ├── Hardware.md
+│   └── PROGRESS.md        # 项目进度记录（历史归档）
+├── build_scripts/         # 构建脚本（含 PlatformIO 快捷方式）
 └── README.md
 ```
 
