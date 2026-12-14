@@ -66,7 +66,9 @@ DoToolCall("self.sensor.get_temperature_humidity")
 LLM 组织回答 → TTS → 扬声器播放
 ```
 
-## 自研 PlatformIO 工程（规划中）
+## 早期自研 PlatformIO 工程（历史）
+
+> 该 PlatformIO 工程是 v0.3.0 之前的早期尝试，当前主项目已统一使用 ESP-IDF（见主仓库）。
 
 **目录：** `firmware/src/`（Arduino）
 
