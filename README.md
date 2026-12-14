@@ -4,6 +4,10 @@
 
 > 不是一个 ESP32 Demo，而是一个长期维护的产品。
 
+![Eliya's Mind 实物照片](docs/assets/eliyas-mind-hardware.jpg)
+
+*实机照片：ST7789 屏幕显示时间、城市天气与 AHT20 室内温湿度；下方是 ESP32-S3 DevKitC-1 与载板，右侧可见外接继电器端子。*
+
 > 📌 **仓库说明**：本仓库保留 v0.3.0 阶段（2026-09）的代码与记录；项目后续开发已迁移到主仓库
 > **[Mrsong503/Eliyas-Mind-ESP32-S3](https://github.com/Mrsong503/Eliyas-Mind-ESP32-S3)**。
 > 下文中标注「已完成」的功能以主仓库当前实现为准。
